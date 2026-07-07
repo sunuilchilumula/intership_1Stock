@@ -1,0 +1,79 @@
+[
+  {
+    "title": "Histogram: close",
+    "file": "01_histogram.png",
+    "what_it_shows": "Frequency and density of close.",
+    "business_insight": "The median is 64.98; the central 50% spans 41.70-98.42.",
+    "recommendation": "Use robust ranges and monitor observations near the tails."
+  },
+  {
+    "title": "Boxplots of numeric variables",
+    "file": "02_boxplot.png",
+    "what_it_shows": "Relative spread, skew and remaining extremes after IQR treatment.",
+    "business_insight": "Features have different dispersion patterns even after standardization.",
+    "recommendation": "Use scaling in distance-based models and retain outlier monitoring."
+  },
+  {
+    "title": "Distribution plot: close",
+    "file": "03_distribution_plot.png",
+    "what_it_shows": "Smoothed density with mean and median reference lines.",
+    "business_insight": "Mean-minus-median equals 21.39, which indicates the direction of skew.",
+    "recommendation": "Prefer median-based benchmarks when the distribution is asymmetric."
+  },
+  {
+    "title": "Scatterplot: high versus open",
+    "file": "04_scatterplot.png",
+    "what_it_shows": "Relationship between open and high.",
+    "business_insight": "Their Pearson correlation is 1.000.",
+    "recommendation": "Investigate nonlinear segments or groups before using the relationship operationally."
+  },
+  {
+    "title": "Correlation heatmap",
+    "file": "05_correlation_heatmap.png",
+    "what_it_shows": "Direction and strength of linear relationships among numeric variables.",
+    "business_insight": "The strongest pair is open / high (r=1.000).",
+    "recommendation": "Avoid placing near-duplicate features together in an unregularized model."
+  },
+  {
+    "title": "Pairplot",
+    "file": "06_pairplot.png",
+    "what_it_shows": "Pairwise distributions and relationships for up to four numeric features.",
+    "business_insight": "Visible clusters, slopes and overlap reveal which variables may be predictive.",
+    "recommendation": "Prioritize clearly separated or strongly associated variables for modeling."
+  },
+  {
+    "title": "Bar/count plot: symbol",
+    "file": "07_bar_countplot.png",
+    "what_it_shows": "Record counts for the most common categories.",
+    "business_insight": "The leading category is AAL with 1,007 rows.",
+    "recommendation": "Account for category imbalance when comparing outcomes or training models."
+  },
+  {
+    "title": "Pie chart: symbol",
+    "file": "08_pie_chart.png",
+    "what_it_shows": "Share of observations across leading categories.",
+    "business_insight": "The largest slice represents 0.2% of rows.",
+    "recommendation": "Use rates as well as raw totals when category sizes differ."
+  },
+  {
+    "title": "Line chart: close",
+    "file": "09_line_chart.png",
+    "what_it_shows": "Average close over date.",
+    "business_insight": "The line makes broad movement and turning points easier to detect.",
+    "recommendation": "Investigate sustained shifts before treating them as stable trends."
+  },
+  {
+    "title": "Trend and moving averages",
+    "file": "ts_trend_rolling_mean.png",
+    "what_it_shows": "Daily average close with 30- and 90-trading-day smoothing.",
+    "business_insight": "The cross-sectional mean close changed 49.3% over the observed period.",
+    "recommendation": "Use symbol-level returns for investment decisions; the aggregate is a market-composition indicator."
+  },
+  {
+    "title": "Seasonal decomposition",
+    "file": "ts_seasonal_decomposition.png",
+    "what_it_shows": "Observed series separated into trend, annual trading-cycle seasonality and residuals.",
+    "business_insight": "Estimated seasonal strength is 0.326.",
+    "recommendation": "Treat seasonal signals cautiously because constituent mix and price scale both change."
+  }
+]

@@ -1,0 +1,144 @@
+{
+  "dataset_id": "Dataset_2_Stock_Prices",
+  "title": "US Stock Prices",
+  "folder": "/Users/sunilchilumula/Documents/Playground/Data_Analytics_Project/Dataset_2_Stock_Prices",
+  "report": "/Users/sunilchilumula/Documents/Playground/Data_Analytics_Project/Dataset_2_Stock_Prices/report/Dataset_2_Stock_Prices_Report.pdf",
+  "original_profile": {
+    "dataset": "US Stock Prices",
+    "source_file": "2) Stock Prices Data Set.csv",
+    "shape": [
+      497472,
+      7
+    ],
+    "columns": [
+      "symbol",
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "data_types": {
+      "symbol": "str",
+      "date": "str",
+      "open": "float64",
+      "high": "float64",
+      "low": "float64",
+      "close": "float64",
+      "volume": "int64"
+    },
+    "memory_bytes": 83130574,
+    "memory_megabytes": 79.279,
+    "missing_by_column": {
+      "symbol": 0,
+      "date": 0,
+      "open": 11,
+      "high": 8,
+      "low": 8,
+      "close": 0,
+      "volume": 0
+    },
+    "total_missing": 27,
+    "duplicate_rows": 0,
+    "target_variable": "close",
+    "recommended_analysis": [
+      "Time Series"
+    ]
+  },
+  "cleaned_profile": {
+    "dataset": "US Stock Prices",
+    "source_file": "2) Stock Prices Data Set.csv",
+    "shape": [
+      497472,
+      7
+    ],
+    "columns": [
+      "symbol",
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "data_types": {
+      "symbol": "string",
+      "date": "datetime64[us]",
+      "open": "float64",
+      "high": "float64",
+      "low": "float64",
+      "close": "float64",
+      "volume": "float64"
+    },
+    "memory_bytes": 53779726,
+    "memory_megabytes": 51.288,
+    "missing_by_column": {
+      "symbol": 0,
+      "date": 0,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0
+    },
+    "total_missing": 0,
+    "duplicate_rows": 0,
+    "target_variable": "close",
+    "recommended_analysis": [
+      "Time Series"
+    ]
+  },
+  "cleaning": {
+    "initial_rows": 497472,
+    "initial_columns": 7,
+    "dropped_unnecessary_columns": [],
+    "standardized_text_columns": [
+      "symbol",
+      "date"
+    ],
+    "converted_date_columns": [
+      "date"
+    ],
+    "duplicates_removed": 0,
+    "missing_before_imputation": {
+      "open": 11,
+      "high": 8,
+      "low": 8
+    },
+    "missing_after_imputation": 0,
+    "outlier_method": "IQR winsorization on eligible feature columns",
+    "outlier_values_capped": 47680,
+    "categorical_encoding": "Semantic labels retained in cleaned data; OneHotEncoder used inside ML pipelines.",
+    "final_rows": 497472,
+    "final_columns": 7
+  },
+  "model_results": [
+    {
+      "type": "Time Series",
+      "date_start": "2014-01-02T00:00:00",
+      "date_end": "2017-12-29T00:00:00",
+      "daily_periods": 1007,
+      "symbols": 505,
+      "rolling_windows": [
+        30,
+        90
+      ],
+      "decomposition_period": 252,
+      "seasonal_strength": 0.326234366711861,
+      "aggregate_change_pct": 49.26772377255142
+    }
+  ],
+  "insights": [
+    "The cleaned dataset contains 497,472 rows and 7 columns.",
+    "No missing values remain after cleaning (0 total).",
+    "The target or focal field is 'close'.",
+    "open has a median of 64.97 and an interquartile range of 56.72.",
+    "high has a median of 65.56 and an interquartile range of 57.14.",
+    "low has a median of 64.35 and an interquartile range of 56.30.",
+    "close has a median of 64.98 and an interquartile range of 56.72.",
+    "'AAL' is the leading symbol category, representing 0.2% of rows.",
+    "The strongest numeric linear relationship is open vs high (r=1.000).",
+    "The aggregate mean closing price changed 49.3% over the sample."
+  ]
+}

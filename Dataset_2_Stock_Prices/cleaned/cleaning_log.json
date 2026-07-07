@@ -1,0 +1,24 @@
+{
+  "initial_rows": 497472,
+  "initial_columns": 7,
+  "dropped_unnecessary_columns": [],
+  "standardized_text_columns": [
+    "symbol",
+    "date"
+  ],
+  "converted_date_columns": [
+    "date"
+  ],
+  "duplicates_removed": 0,
+  "missing_before_imputation": {
+    "open": 11,
+    "high": 8,
+    "low": 8
+  },
+  "missing_after_imputation": 0,
+  "outlier_method": "IQR winsorization on eligible feature columns",
+  "outlier_values_capped": 47680,
+  "categorical_encoding": "Semantic labels retained in cleaned data; OneHotEncoder used inside ML pipelines.",
+  "final_rows": 497472,
+  "final_columns": 7
+}

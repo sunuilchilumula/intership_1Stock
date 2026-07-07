@@ -1,0 +1,16 @@
+[
+  {
+    "type": "Time Series",
+    "date_start": "2014-01-02T00:00:00",
+    "date_end": "2017-12-29T00:00:00",
+    "daily_periods": 1007,
+    "symbols": 505,
+    "rolling_windows": [
+      30,
+      90
+    ],
+    "decomposition_period": 252,
+    "seasonal_strength": 0.326234366711861,
+    "aggregate_change_pct": 49.26772377255142
+  }
+]

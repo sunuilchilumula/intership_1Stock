@@ -1,0 +1,88 @@
+{
+  "original": {
+    "dataset": "US Stock Prices",
+    "source_file": "2) Stock Prices Data Set.csv",
+    "shape": [
+      497472,
+      7
+    ],
+    "columns": [
+      "symbol",
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "data_types": {
+      "symbol": "str",
+      "date": "str",
+      "open": "float64",
+      "high": "float64",
+      "low": "float64",
+      "close": "float64",
+      "volume": "int64"
+    },
+    "memory_bytes": 83130574,
+    "memory_megabytes": 79.279,
+    "missing_by_column": {
+      "symbol": 0,
+      "date": 0,
+      "open": 11,
+      "high": 8,
+      "low": 8,
+      "close": 0,
+      "volume": 0
+    },
+    "total_missing": 27,
+    "duplicate_rows": 0,
+    "target_variable": "close",
+    "recommended_analysis": [
+      "Time Series"
+    ]
+  },
+  "cleaned": {
+    "dataset": "US Stock Prices",
+    "source_file": "2) Stock Prices Data Set.csv",
+    "shape": [
+      497472,
+      7
+    ],
+    "columns": [
+      "symbol",
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "data_types": {
+      "symbol": "string",
+      "date": "datetime64[us]",
+      "open": "float64",
+      "high": "float64",
+      "low": "float64",
+      "close": "float64",
+      "volume": "float64"
+    },
+    "memory_bytes": 53779726,
+    "memory_megabytes": 51.288,
+    "missing_by_column": {
+      "symbol": 0,
+      "date": 0,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0
+    },
+    "total_missing": 0,
+    "duplicate_rows": 0,
+    "target_variable": "close",
+    "recommended_analysis": [
+      "Time Series"
+    ]
+  }
+}

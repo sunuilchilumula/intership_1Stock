@@ -1,0 +1,12 @@
+[
+  "The cleaned dataset contains 497,472 rows and 7 columns.",
+  "No missing values remain after cleaning (0 total).",
+  "The target or focal field is 'close'.",
+  "open has a median of 64.97 and an interquartile range of 56.72.",
+  "high has a median of 65.56 and an interquartile range of 57.14.",
+  "low has a median of 64.35 and an interquartile range of 56.30.",
+  "close has a median of 64.98 and an interquartile range of 56.72.",
+  "'AAL' is the leading symbol category, representing 0.2% of rows.",
+  "The strongest numeric linear relationship is open vs high (r=1.000).",
+  "The aggregate mean closing price changed 49.3% over the sample."
+]
